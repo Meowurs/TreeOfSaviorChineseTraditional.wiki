@@ -6,7 +6,7 @@
 
 翻譯時，若有任何建議、討論、回饋，都可以使用右邊選單的 [**Issues**](https://github.com/Meowurs/TreeOfSaviorChineseTraditional/issues) 功能回報。
 
-中文撰寫請參考 [中文翻譯準則](https://github.com/Meowurs/TreeOfSaviorChineseTraditional/wiki/中文翻譯準則)。
+中文撰寫請參考 [**中文翻譯準則**](https://github.com/Meowurs/TreeOfSaviorChineseTraditional/wiki/中文翻譯準則)。
 
 你也可以到官方的 [Tree of Savior English Translation Discord](https://discord.gg/0RoYSiES4f4zwAk8) 即時與英文譯者討論。
 
