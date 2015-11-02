@@ -1,27 +1,25 @@
-##Interested in contributing to TOS translations? 
+##想試著貢獻翻譯嗎？
 
-Here's the [**Guidelines**](https://github.com/Treeofsavior/EnglishTranslation/wiki/Guidelines) and a quick guide on [**How to Contribute**](https://github.com/Treeofsavior/EnglishTranslation/wiki/1.%20How%20to%20Contribute).
+可以先參考 [**編輯指南**](https://github.com/Meowurs/TreeOfSaviorChineseTraditional/wiki/%E7%B7%A8%E8%BC%AF%E6%8C%87%E5%8D%97) 以及快速導覽文章：[**如何貢獻**](https://github.com/Meowurs/TreeOfSaviorChineseTraditional/wiki/1.%20%E5%A6%82%E4%BD%95%E8%B2%A2%E7%8D%BB)。
 
-Check the [**Reference**](https://github.com/Treeofsavior/EnglishTranslation/wiki/2.%20Reference) on the right for terms used in TOS.
+翻譯時請參考 [**參考資料**](https://github.com/Treeofsavior/EnglishTranslation/wiki/2.%20Reference) 來統一專有名詞的翻譯。
 
-In the meantime, please use the [**Issues**](https://github.com/Treeofsavior/EnglishTranslation/issues) menu on the right to for discussions, suggestions, and feedbacks.
+翻譯時，若有任何建議、討論、回饋，都可以使用右邊選單的 [**Issues**](https://github.com/Treeofsavior/EnglishTranslation/issues) 功能回報。
 
-Active discussions also take place in the [Tree of Savior English Translation Discord](https://discord.gg/0RoYSiES4f4zwAk8) so check it out as well.
+你也可以到官方的 [Tree of Savior English Translation Discord](https://discord.gg/0RoYSiES4f4zwAk8) 即時與英文譯者討論。
 
-Be sure to check the guidelines 
+再強調一次，請記得閱讀 [**編輯指南**](https://github.com/Meowurs/TreeOfSaviorChineseTraditional/wiki/%E7%B7%A8%E8%BC%AF%E6%8C%87%E5%8D%97) 。
 
 
 
 ### Reminders : 
 
-* **PLEASE DO NOT CHANGE** the lines codes (ex: QUEST_LV_0100_20150312_000501, ETC_20150312_000501)
+* **請不要更動** 列前行號 (如：QUEST_LV_0100_20150312_000501， ETC_20150312_000501)
 
-* The tag '{nl}' starts the translations on a new line. If the translations of a line is too long, you may use {nl} to change lines where necessary.
+* 可以使用 '{nl}' 標籤來換行。如果單行的文字太長，必要時可以使用 {nl} 換行標籤。
 
-* For translations that refer to names (classes, items, monsters, etc) :
-  * Please treat them as proper nouns and use uppercase for the first letter of each word. 
-    (example: Highlander costume -> Highlander Costume)
-  * As much as possible, please keep the names short to fit in UI.
-  * You may use [**Issues**](https://github.com/Treeofsavior/EnglishTranslation/issues) to suggest changes for names in the reference.
+* 翻譯專有名詞時 (職業、道具、魔物等)，請注意以下狀況：
+  * 盡可能言簡意賅，不讓文字超出介面。
+  * 使用 [**Issues**](https://github.com/Treeofsavior/EnglishTranslation/issues) 功能 來建議新增或修改專有名詞。
 
  
